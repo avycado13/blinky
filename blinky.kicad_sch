@@ -3370,6 +3370,28 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C99772"
+			(at 214.63 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "204-10SURD/S530-A3"
+			(at 214.63 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "78b5c3bc-9107-4df8-8909-7b61f48c0531")
 		)
@@ -3694,6 +3716,28 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C99772"
+			(at 214.63 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "204-10SURD/S530-A3"
+			(at 214.63 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "1e2291ac-a819-4a77-9bb8-bb269ec4665b")
 		)
@@ -3774,6 +3818,28 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
+			(at 214.63 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C99772"
+			(at 214.63 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "204-10SURD/S530-A3"
 			(at 214.63 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -3952,6 +4018,28 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C99772"
+			(at 214.63 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "204-10SURD/S530-A3"
+			(at 214.63 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f032f965-847e-4873-81a9-84a8700e4d91")
 		)
@@ -4034,7 +4122,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "CD4017BE"
 			(at 138.43 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -4045,7 +4133,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" ""
+		(property "LCSC Part #" "C32710674"
 			(at 138.43 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -4158,7 +4246,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "LED_THT:LED_D3.0mm"
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
 			(at 219.202 92.71 90)
 			(hide yes)
 			(show_name no)
@@ -4281,6 +4369,28 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C99772"
+			(at 214.63 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "204-10SURD/S530-A3"
+			(at 214.63 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "722330ee-4c08-4cbc-9825-68239c8d1e3b")
 		)
@@ -4352,6 +4462,28 @@
 		)
 		(property "Description" "Precision Timers, 555 compatible, PDIP-8"
 			(at 99.06 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C46749"
+			(at 99.06 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "NE555P"
+			(at 99.06 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5017,6 +5149,28 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C99772"
+			(at 214.63 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "204-10SURD/S530-A3"
+			(at 214.63 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "850bdc21-a4bc-4fa7-907b-5976275ee53d")
 		)
@@ -5097,6 +5251,28 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
+			(at 214.63 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C99772"
+			(at 214.63 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "204-10SURD/S530-A3"
 			(at 214.63 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -5197,6 +5373,28 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C99772"
+			(at 214.63 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "204-10SURD/S530-A3"
+			(at 214.63 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "3c56535d-4fb0-4eb3-a786-b23e5b6254a1")
 		)
@@ -5244,7 +5442,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_THT:LED_D3.0mm"
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
 			(at 49.53 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -5367,6 +5565,28 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C99772"
+			(at 214.63 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "204-10SURD/S530-A3"
+			(at 214.63 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "9d6f41a5-bb92-4d63-934b-51d477d657e5")
 		)
@@ -5416,7 +5636,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "LED_THT:LED_D3.0mm"
+		(property "Footprint" "Potentiometer_THT:Potentiometer_Vishay_T93YA_Vertical"
 			(at 50.8 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -5534,7 +5754,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "LED_THT:LED_D3.0mm"
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
 			(at 60.452 74.93 90)
 			(hide yes)
 			(show_name no)
@@ -5657,6 +5877,28 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C99772"
+			(at 214.63 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "204-10SURD/S530-A3"
+			(at 214.63 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "0503832f-3f5f-4665-8ebd-942e99520390")
 		)
@@ -5693,7 +5935,7 @@
 				)
 			)
 		)
-		(property "Value" "0.01uF"
+		(property "Value" "10nF"
 			(at 50.8 92.71 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5703,7 +5945,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm"
+		(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm"
 			(at 54.61 85.3948 0)
 			(hide yes)
 			(show_name no)
